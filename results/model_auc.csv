@@ -1,0 +1,3 @@
+model,test_auc,no_show_rate
+Gradient boosting,0.683,0.098
+Logistic regression,0.672,0.098
